@@ -1,0 +1,18 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+# Private inputs, exports, and run history
+private/
+data/
+raw-exports/
+logs/
+*.log
+# Local files
+.DS_Store
+node_modules/
+__pycache__/
