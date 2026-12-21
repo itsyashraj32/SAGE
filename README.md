@@ -20,7 +20,7 @@ The export references schedule 0.1.18, Google Sheets 0.16.2, Gemini 0.1.12, and 
 2. Reconnect Google Sheets, Gemini, and Gmail in Activepieces. No credentials are included in this repository.
 3. Replace every spreadsheet and sheet placeholder by selecting your own test spreadsheet and tabs. Configure Find Rows filters to return the intended records.
 4. Check the master-sheet mapping: column A is the employee ID and column B is the faculty name in this export. Confirm your actual sheet output structure before using the code step.
-5. Replace `[Insert 7. Code -> result]` in the Gemini prompt with the actual code-step output using Activepieces' data picker.
+5. Map the history columns in the code step before testing. The template reads ID from A, Employee_ID or Employee ID. For lettered columns add mappings such as `b:'date', c:'hours'` to the corresponding `columns` object after checking the schema. Allow only the metrics needed for the demo. Confirm the Gemini prompt resolves the code step’s `context` output.
 6. Inspect Gemini's returned structure and parse its JSON text if needed before mapping fields into the email body.
 7. Set the recipient to your own test inbox and remove or replace the placeholder calendar invite address. The distributed Gmail action is skipped. Enable it only for a controlled synthetic-data test after verifying all mappings.
 8. Check the timezone and weekly schedule. Publish only after an end-to-end test with synthetic records and a verified recipient.
